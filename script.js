@@ -3,7 +3,7 @@
 // =========================================================================
 const CONFIG = {
   // 1. Tên người nhận (Crush của bạn):
-  to: "Kim Phụng",
+  to: "Người Ấy",
 
   // 2. Tên người gửi (Bạn):
   from: "Minh",
